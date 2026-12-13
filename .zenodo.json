@@ -1,0 +1,12 @@
+{
+  "title": "Analysis code: Nationwide 229-district Bayesian spatiotemporal analysis of adolescent fitness, learning ecosystems, and time use in South Korea",
+  "description": "Analysis code (R-INLA BYM2+RW1, post-COVID interactions, time-use substitution, sensitivity suite, and GIS figure scripts) across 229 South Korean districts. Code only; no raw data included.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Kim, Seongdae",
+      "affiliation": "SNU College, Seoul National University"
+    }
+  ]
+}
